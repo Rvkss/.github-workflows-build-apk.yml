@@ -12,7 +12,7 @@ class IslandBinder(
     private val context: Context,
     private val root: View
 ) {
-    private val islandContainer: View = root.findViewById(R.id.islandContainer)
+    private val islandContainer: View = root.findViewById<View?>(R.id.islandContainer) ?: root
     private val islandPill: LinearLayout = root.findViewById(R.id.islandPill)
     private val compactTitle: TextView = root.findViewById(R.id.islandCompactTitle)
     private val compactBadge: TextView = root.findViewById(R.id.islandCompactBadge)
