@@ -1,0 +1,14 @@
+<resources>
+    <color name="oneui_bg">#0F141E</color>
+    <color name="oneui_card">#1C2434</color>
+    <color name="oneui_card_light">#263147</color>
+    <color name="oneui_accent">#3B82F6</color>
+    <color name="oneui_accent_soft">#60A5FA</color>
+    <color name="oneui_text_primary">#F8FAFC</color>
+    <color name="oneui_text_secondary">#94A3B8</color>
+    <color name="island_bg">#090A0F</color>
+    <color name="island_border">#283044</color>
+    <color name="ram_green">#22C55E</color>
+    <color name="ram_amber">#F59E0B</color>
+    <color name="ram_red">#EF4444</color>
+</resources>

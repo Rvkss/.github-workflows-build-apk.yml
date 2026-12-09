@@ -1,0 +1,1 @@
+-keep class com.oneui95.islandlauncher.** { *; }
